@@ -1,0 +1,628 @@
+@import url('https://fonts.googleapis.com/css2?family=Merienda&family=Nunito:wght@200;300;400;500;600;700&display=swap');
+
+:root{
+    --main-color: #be9c79;
+    --black:#333;
+    --white:#fff;
+    --light-color:#666;
+    --border:2rem solid var(--black);
+    --box-shadow:0. 5rem 1rem rgba(0,0,0,.1);
+}
+*{
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none; border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+*::selection{
+    background-color: var(--main-color);
+    color: var(--white);
+}
+::-webkit-scrollbar{
+    height:.5rem;
+    width: 1rem;
+}
+::-webkit-scrollbar-track{
+    background-color: transparent;
+}
+::-webkit-scrollbar-thumb{
+    background-color: var(--main-color);
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+section{
+    padding: 3rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.heading{
+    text-align: center;
+    font-size: 3.5rem;
+    padding: 1rem;
+    color: var(--black);
+    background-color: var(--main-color);
+}
+
+.heading span{
+    color: var(--black);
+}
+.btn{
+    border: 1px solid ;
+    display: inline-block;
+    margin-top: 1rem;
+    background-color:none;
+    cursor: pointer;
+    color: var(--black);
+    font-size: 1.8rem;
+    padding: 1rem 3rem;
+    font-family: montserrat;
+}
+.btn:hover{
+    background-color: var(--main-color);
+}
+
+
+
+
+
+
+
+/*header*/
+
+
+.header{
+    position: sticky;
+    top:0; left: 0; right: 0;
+    background-color:var(--white);
+    box-shadow: var(--box-shadow);
+    z-index: 1000;
+}
+.header .flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    padding: 1.5rem 2rem;
+}
+.header .flex .logo{
+   height: 6rem;
+   color:var(--main-color);
+   font-size: 5rem;
+    font-weight: bolder;
+    text-shadow: 2px 2px;
+    font-family: "Lucida Console", "Courier New", monospace;
+}
+.header .flex .navbar a{
+    margin-left: 2rem;
+    font-size: 2rem;
+    color: var(--black);
+}
+.header .flex .navbar a:hover{
+    text-decoration: underline;
+    color: var(--main-color);
+}
+#menu-btn{
+    display: none;
+    font-size: 2.5rem;
+    color: var(--main-color);
+    cursor: pointer;
+}
+
+
+
+
+/*home*/
+.home-bg{
+    background:linear-gradient(90deg, var(--white),transparent 70%), url(Images/coffee-beans-with-props-making-coffee.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.home-bg .home{
+    min-height: 70rem;
+    display: flex;
+    align-items: center;
+}
+.home-bg .home .content{
+    width: 50rem;
+    text-align: center;
+}
+.home-bg .home .content h3{
+    font-size: 6rem;
+    color: var(--white);
+    font-family: 'merienda one', cursive;
+}
+.home-bg .home .content p{
+    padding: 1rem 0;
+    font-size: 1.6rem;
+    color: var(--black);
+    line-height: 2;
+    font-weight: bolder;
+}
+
+
+
+
+
+/*about*/
+.about{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    
+}
+.about .image{
+    flex:1 1 50rem;
+}
+.about .image img{
+    width: 80%;
+    
+}
+.about .content{
+    flex:1 1 60rem;
+}
+ .story{
+    font-size: 4rem;
+    color: var(--black);
+    text-align: center;
+    background-color: #be9c79;
+}
+.about .content p{
+    padding: 1rem 0;
+    line-height: 2;
+    color:var(--black);
+    font-size: 1.5rem;
+}
+.AboutUrban h3{
+    color:var(--main-color);
+    font-size: 50px;
+}
+
+
+
+
+.vm{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 75px auto;
+    text-align: center;
+}
+
+.crd{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    margin: 0px 20px;
+    padding: 20px 20px;
+    background-color: var(--white);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.crd:hover{
+    background-color:var(--main-color);
+    transition: 0.4s ease;
+}
+
+.crd .icon{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.crd h4{
+    font-size: 28px;
+    color:var(--black);
+    margin-bottom: 20px;
+}
+
+.crd p{
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+    color: var(--black);
+}
+
+/*speciality*/
+.speciality .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap:1.5rem;
+  }
+  
+  .speciality .box-container .box{
+    overflow: hidden;
+    box-shadow: 0 1rem 2rem rgba(0,0,0,.1);
+    border:1rem solid #fff;
+    border-radius: .5rem;
+    flex:1 1 30rem;
+    height: 25rem;
+    position: relative;
+  }
+  
+  .speciality .box-container .box img{
+    height: 100%;
+    width:100%;
+    object-fit: cover;
+  }
+  
+  .speciality .box-container .box .content{
+    position: absolute;
+    top:-100%; left:0;
+    height: 100%;
+    width:100%;
+    text-align: center;
+    background:rgba(0,0,0,.7);
+    padding:2rem;
+    padding-top: 5rem;
+  }
+  
+  .speciality .box-container .box:hover .content{
+    top:0;
+  }
+  
+  .speciality .box-container .box .content h3{
+    font-size: 2.5rem;
+    color:var(--white);
+  }
+  
+  .speciality .box-container .box .content p{
+    font-size: 1.5rem;
+    color:#eee;
+    padding:.5rem 0;
+    line-height: 1.5;
+  }
+
+
+.menu_btn{
+    border: 1px solid ;
+    display: inline-block;
+    margin-top: 1rem;
+    background-color:var(--main-color);
+    cursor: pointer;
+    color: var(--black);
+    font-size: 1.8rem;
+    padding: 1rem 3rem;
+    font-family: montserrat;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*menu*/
+.menu{
+    width: 100%;
+    padding: 70px 0;
+}
+
+.menu h1{
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+
+.menu .menu_box{
+    width: 95%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 15px;
+}
+
+.menu .menu_box .menu_card{
+    width: 325px;
+    height: 480px;
+    padding-top: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px var(--black);
+}
+
+.menu .menu_box .menu_card .menu_image{
+    width: 300px;
+    height: 245px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.menu .menu_box .menu_card .menu_image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.3s;
+}
+
+.menu .menu_box .menu_card .menu_image:hover img{
+    transform: scale(1.1);
+}
+
+.menu .menu_box .menu_card .small_card{
+    width: 45px;
+    height: 45px;
+    float: right;
+    position: relative;
+    top: -240px;
+    right: -8px;
+    opacity: 0;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.menu .menu_box .menu_card:hover .small_card{
+    position: relative;
+    top: -240px;
+    right: 20px;
+    opacity: 1;
+}
+
+.menu .menu_box .menu_card .small_card i{
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 50px;
+    color: white;
+    cursor: pointer;
+    text-shadow: 0 0 6px white;
+    transition: 0.2s;
+}
+
+.menu .menu_box .menu_card .small_card i:hover{
+    color: red;
+}
+
+.menu .menu_box .menu_card .menu_info h2{
+    width: 60%;
+    text-align: center;
+    margin: 10px auto 10px auto;
+    font-size: 25px;
+    color: var(--main-color);
+}
+
+.menu .menu_box .menu_card .menu_info p{
+    text-align: center;
+    margin-top: 8px;
+    line-height: 21px;
+    font-size: 15px;
+}
+
+.menu .menu_box .menu_card .menu_info h3{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.menu .menu_box .menu_card .menu_info .menu_icon{
+    color: rgb(208, 208, 5);
+    text-align: center;
+    margin: 10px 0 20px 0;
+    font: 20px;
+}
+
+.menu .menu_box .menu_card .menu_info .btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    padding: 8px 10px;
+    margin: 0 80px;
+    transition: 0.3s;
+}
+
+
+
+
+
+
+/*gallery*/
+
+.gallery .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap:1.5rem;
+  }
+  
+  .gallery .box-container .box{
+    overflow: hidden;
+    box-shadow: 0 1rem 2rem rgba(0,0,0,.1);
+    border:1rem solid #fff;
+    border-radius: .5rem;
+    flex:1 1 30rem;
+    height: 25rem;
+    position: relative;
+  }
+  
+  .gallery .box-container .box img{
+    height: 100%;
+    width:100%;
+    object-fit: cover;
+  }
+
+
+
+/*order*/
+.order .row{
+    padding: 2rem;
+    box-shadow: 0 .5rem 1rem;
+    background: var(--white);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    border-radius: .5rem;
+    
+}
+
+.order .row .image{
+    flex: 1 1 30rem;
+}
+
+.order .row .image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: .5rem;
+}
+
+.order .row form{
+    flex: 1 1 50rem;
+    padding: 1rem;
+}
+
+.order .row form .inputBox{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+.order .row form .inputBox input, .order .row form textarea{
+    padding: 1rem;
+    margin: 1rem 0;
+    font-size: 1.7rem;
+    color: var(--black);
+    text-transform: none;
+    border: .1rem solid var(--black);
+    border-radius: .5rem;
+    width: 49%;
+}
+
+.order .row form textarea{
+    width: 100%;
+    resize: none;
+    height: 15rem;
+}
+
+/*footer*/
+.footer .box-container1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    background-color: none;
+}
+
+.footer .box-container1 .box{
+    flex: 1 1 25rem;
+    background-color: none;
+}
+
+.footer .box-container1 .box h3{
+    color: #333;
+    font-size: 2.5rem;
+    padding: 1rem 0;
+}
+
+.footer .box-container1 .box a{
+    display: block;
+    color: #666;
+    font-size: 1.5rem;
+    padding: 1rem 0;
+}
+
+
+.footer .box-container1 .box  a:hover{
+    color: var(--pink);
+    text-decoration: underline;
+}
+
+.footer .box-container1 .box img{
+    margin-top: 1rem;
+}
+
+.footer .credit{
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    padding-top: 2.5rem;
+    font-size: 2rem;
+    color: #333;
+    border-top: .1rem solid rgba(0,0,0,.1);
+}
+
+.footer .credit span{
+    color: var(--pink);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*media quaries*/
+@media (max-width:991px){
+    hrml{
+        font-size: 55%;
+    }
+}
+@media (max-width:768px){
+    #menu-btn{
+        display: inline-block;
+    }
+    .header .flex .navbar{
+        position: absolute;
+        top: 99%; left: 0; right: 0;
+        background-color: var(--white);
+        border-top: var(--border);
+        border-bottom: var(--border);
+    }
+    .header .flex .navbar a{
+        display: block;
+        margin: 2rem;
+    }
+}
+
+@media (max-width:450px){
+    hrml{
+        font-size: 50%;
+    }
+}
+
